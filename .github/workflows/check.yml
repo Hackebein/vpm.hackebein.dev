@@ -1,0 +1,19 @@
+name: Check listing
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build standalone listing
+        run: python3 scripts/build.py
+      - name: Verify routes and feed
+        run: node scripts/check.mjs
