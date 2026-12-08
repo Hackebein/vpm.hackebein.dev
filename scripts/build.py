@@ -17,6 +17,7 @@ TYPES = {
     '.css': 'text/css; charset=utf-8',
     '.svg': 'image/svg+xml; charset=utf-8',
     '.png': 'image/png',
+    '.webp': 'image/webp',
 }
 
 
@@ -52,7 +53,7 @@ def validate_previews(files):
             raise ValueError(f'Missing or repeated preview images for {package}')
         for image in preview['images']:
             path = f'/assets/previews/{image}'
-            if not re.fullmatch(re.escape(package) + r'-[a-f0-9]{16}\.png', image) or path not in files:
+            if not re.fullmatch(re.escape(package) + r'-[a-f0-9]{16}\.(?:webp|png)', image) or path not in files:
                 raise ValueError(f'Invalid preview image for {package}: {image}')
 
 
@@ -63,9 +64,11 @@ def main():
             continue
         path = '/' + file.relative_to(SITE).as_posix()
         body = file.read_bytes()
-        image = file.suffix == '.png'
-        if image and not body.startswith(b'\x89PNG\r\n\x1a\n'):
+        image = file.suffix in ('.png', '.webp')
+        if file.suffix == '.png' and not body.startswith(b'\x89PNG\r\n\x1a\n'):
             raise ValueError(f'Invalid PNG: {path}')
+        if file.suffix == '.webp' and (body[:4] != b'RIFF' or body[8:12] != b'WEBP'):
+            raise ValueError(f'Invalid WebP: {path}')
         if not image and re.search(rb'https?://[^/\s"\x27]*\bvpmm\.dev\b', body, re.I):
             raise ValueError(f'{path} depends on VPMM')
         if path == '/index.json':

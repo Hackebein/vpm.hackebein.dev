@@ -3,100 +3,100 @@
     "version": "11.0.54",
     "archiveSha256": "5ae8e167dd840d495baac4fb2f751ec9dee606fa7de666726530f49698a81244",
     "images": [
-      "com.poiyomi.pro-b71fca6727c7c272.png"
+      "com.poiyomi.pro-5c1e125801ca53cf.webp"
     ]
   },
   "com.poiyomi.thryeditor": {
     "version": "2.74.4",
     "archiveSha256": "546842cc47c228482dcfc25c960c77f4c9cc42f21bf0921cd3f9f9411b0a6e88",
     "images": [
-      "com.poiyomi.thryeditor-691e54a7d2294bce.png",
-      "com.poiyomi.thryeditor-7308d1d5bf6c0334.png",
-      "com.poiyomi.thryeditor-e586dc495542d471.png",
-      "com.poiyomi.thryeditor-1a5bd430e63cbc95.png",
-      "com.poiyomi.thryeditor-8f167f6ebb7ba730.png",
-      "com.poiyomi.thryeditor-ac66f9b545faa1c2.png",
-      "com.poiyomi.thryeditor-a4be567deb4286ca.png"
+      "com.poiyomi.thryeditor-8efb4ef48e1c6633.webp",
+      "com.poiyomi.thryeditor-1439318cbe670b5f.webp",
+      "com.poiyomi.thryeditor-751b7b513071a87d.webp",
+      "com.poiyomi.thryeditor-d45c3b0c5cf7e018.webp",
+      "com.poiyomi.thryeditor-2e32eed36736c916.webp",
+      "com.poiyomi.thryeditor-b3e91d1de745e050.webp",
+      "com.poiyomi.thryeditor-9a887e7835890672.webp"
     ]
   },
   "com.ygdr.mdv": {
     "version": "1.2.1",
     "archiveSha256": "5347456b1a02e4c26232b072b0c8adb517e6efe113709783c115897e641fc97c",
     "images": [
-      "com.ygdr.mdv-4a097b1d3229f126.png",
-      "com.ygdr.mdv-7209cedfb8a15f84.png",
-      "com.ygdr.mdv-d771a847c5829a54.png"
+      "com.ygdr.mdv-62121456d5982848.webp",
+      "com.ygdr.mdv-391bdb0afd4e73a4.webp",
+      "com.ygdr.mdv-f59424cfa4c98450.webp"
     ]
   },
   "hackebein.dependency-finder": {
     "version": "1.0.0",
     "archiveSha256": "93d1080a3e43eac4018635fd15e9d2882cec0aea9dacc4d00bee212b56da01ea",
     "images": [
-      "hackebein.dependency-finder-ae9eb7750b6cf393.png"
+      "hackebein.dependency-finder-35668d2f6e0d3648.webp"
     ]
   },
   "hackebein.objecttracking": {
     "version": "1.0.7",
     "archiveSha256": "1de5a4277f46c25cbaa7d9c9139d21255542a8f6ca4d2c7bfa25d1c2b84c3ee8",
     "images": [
-      "hackebein.objecttracking-0ed3057a43b20ea0.png",
-      "hackebein.objecttracking-d7f204b2269e8c07.png",
-      "hackebein.objecttracking-72774f2f3670d65e.png",
-      "hackebein.objecttracking-7c86293df5b02407.png",
-      "hackebein.objecttracking-4c27b21f525c0dec.png",
-      "hackebein.objecttracking-c4e237618afb21e9.png",
-      "hackebein.objecttracking-889c481355fffad7.png"
+      "hackebein.objecttracking-3914c24dd69ec8d7.webp",
+      "hackebein.objecttracking-207606a2f04da140.webp",
+      "hackebein.objecttracking-98ed840cc3be241a.webp",
+      "hackebein.objecttracking-278e9874de60ae82.webp",
+      "hackebein.objecttracking-b3f7c35b0361f890.webp",
+      "hackebein.objecttracking-025d4ad8b8a64509.webp",
+      "hackebein.objecttracking-11cb53ec8fc23fd1.webp"
     ]
   },
   "hackebein.objecttracking.assets.cup40oz": {
     "version": "1.0.0",
     "archiveSha256": "2b3c74f3265118390d9814bfa7d91ccf7abb88cf60c03356a180937f99240f45",
     "images": [
-      "hackebein.objecttracking.assets.cup40oz-65f9d645df097df5.png",
-      "hackebein.objecttracking.assets.cup40oz-2a411438dc9b58a9.png",
-      "hackebein.objecttracking.assets.cup40oz-b22c8bde640bdafe.png"
+      "hackebein.objecttracking.assets.cup40oz-83434d07b9b9de64.webp",
+      "hackebein.objecttracking.assets.cup40oz-dca955dc4f6e0f57.webp",
+      "hackebein.objecttracking.assets.cup40oz-41d09d47b3eb5e58.webp"
     ]
   },
   "hackebein.objecttracking.assets.lyra-moon": {
     "version": "1.0.0",
     "archiveSha256": "7f78cb8c4652b50f24f4e4f03a72515a1e12062a214a8ae0e87c1927e4f518d8",
     "images": [
-      "hackebein.objecttracking.assets.lyra-moon-87edb96ea0e9da36.png",
-      "hackebein.objecttracking.assets.lyra-moon-9e75e9f40e7d021a.png",
-      "hackebein.objecttracking.assets.lyra-moon-714147aca87368be.png",
-      "hackebein.objecttracking.assets.lyra-moon-0680679a2015ae81.png"
+      "hackebein.objecttracking.assets.lyra-moon-2bcd57dba4cc3dbb.webp",
+      "hackebein.objecttracking.assets.lyra-moon-be00c1f189bcb0c9.webp",
+      "hackebein.objecttracking.assets.lyra-moon-bebae3a62983a344.webp",
+      "hackebein.objecttracking.assets.lyra-moon-ae13c80292eca6b7.webp"
     ]
   },
   "hackebein.objecttracking.examples.pole-simple": {
     "version": "1.0.1",
     "archiveSha256": "ae7abf102d96dfc8fd2804c504bdf02829885195a9771c4b9258365fb5661fbb",
     "images": [
-      "hackebein.objecttracking.examples.pole-simple-7a45b8ab9f360819.png",
-      "hackebein.objecttracking.examples.pole-simple-17f67c8a54280b13.png",
-      "hackebein.objecttracking.examples.pole-simple-abaea9b288be9992.png",
-      "hackebein.objecttracking.examples.pole-simple-570e790d5c3945df.png"
+      "hackebein.objecttracking.examples.pole-simple-98a39417ed2e9fd2.webp",
+      "hackebein.objecttracking.examples.pole-simple-0a4b9a6ee1251c65.webp",
+      "hackebein.objecttracking.examples.pole-simple-9b0043c69a583487.webp",
+      "hackebein.objecttracking.examples.pole-simple-c1f00a47805a1621.webp"
     ]
   },
   "hackebein.vpm.packager": {
     "version": "0.1.4",
     "archiveSha256": "eb06c3edc624834a515300cd4a7ff5874425b96ae1a3de6597f9e980dd1f21dc",
     "images": [
-      "hackebein.vpm.packager-509ee72c375f80b9.png",
-      "hackebein.vpm.packager-337d2232b6f40c06.png",
-      "hackebein.vpm.packager-b4876989cbd52350.png"
+      "hackebein.vpm.packager-18ce9b12d66dfc07.webp",
+      "hackebein.vpm.packager-4c636ce5a6a5a716.webp",
+      "hackebein.vpm.packager-9514ce517609703c.webp"
     ]
   },
   "nadena.dev.ndmf": {
     "version": "1.15.1",
     "archiveSha256": "09a7c0a7bb2d1a938ce1a66d9ac0813c0c89d1f00aec46b10265bdea7f21a905",
     "images": [
-      "nadena.dev.ndmf-27297f796981ca0f.png",
-      "nadena.dev.ndmf-4b9ecf5d4d131dbf.png",
-      "nadena.dev.ndmf-e3dedfc9942dab89.png",
-      "nadena.dev.ndmf-b08c83124b30d245.png",
-      "nadena.dev.ndmf-c4bb366a74560166.png",
-      "nadena.dev.ndmf-2d396653796b5078.png",
-      "nadena.dev.ndmf-ec2bb03f92138bc5.png"
+      "nadena.dev.ndmf-271fa5b8af146566.webp",
+      "nadena.dev.ndmf-0d4ade7ca3ba3600.webp",
+      "nadena.dev.ndmf-5d30ff5891a981d3.webp",
+      "nadena.dev.ndmf-8680e5639441f2a3.webp",
+      "nadena.dev.ndmf-2cd0ccea22d8b440.webp",
+      "nadena.dev.ndmf-6fa86d2eced688d3.webp",
+      "nadena.dev.ndmf-065bc2184442891c.webp"
     ]
   }
 }

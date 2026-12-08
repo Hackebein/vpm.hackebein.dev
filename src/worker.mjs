@@ -32,7 +32,7 @@ export default {
       return new Response(null, { status: 304, headers });
     }
     if (request.method === 'HEAD') return new Response(null, { headers });
-    const body = file.type === 'image/png'
+    const body = file.type === 'image/png' || file.type === 'image/webp'
       ? Uint8Array.from(atob(file.body), character => character.charCodeAt(0))
       : file.body;
     return new Response(body, { headers });

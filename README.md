@@ -8,7 +8,7 @@ The host serves the page, styles, script and catalog directly. Package downloads
 
 Update `site/index.json` from an authorized publisher release. Check the package ID and version in its `package.json`, and set the archive HTTPS URL and both SHA-256 fields from the bytes that URL serves. Keep declared VPM dependencies and legacy manifest fields. The current catalog and the serving runtime have no dependency on VPMM.
 
-Put published package screenshots in `site/assets/previews/` and list them in `site/assets/previews.json` under the package ID, with the version and archive SHA-256 they depict. List the thumbnail first. The build verifies those identities against the install feed. When an archive leaves the feed, remove its preview entry or select screenshots for a remaining version.
+Put published package screenshots in `site/assets/previews/` and list them in `site/assets/previews.json` under the package ID, with the version and archive SHA-256 they depict. Use lossless WebP or PNG and list the thumbnail first. The build verifies those identities against the install feed. When an archive leaves the feed, remove its preview entry or select screenshots for a remaining version.
 
 ```sh
 python3 scripts/build.py

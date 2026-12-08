@@ -37,9 +37,10 @@ for (const { images } of Object.values(previews)) {
   for (const filename of images) {
     const asset = get('/assets/previews/' + filename);
     assert.equal(asset.status, 200);
-    assert.equal(asset.headers.get('content-type'), 'image/png');
+    const extension = filename.split('.').at(-1);
+    assert.equal(asset.headers.get('content-type'), `image/${extension}`);
     const hash = createHash('sha256').update(new Uint8Array(await asset.arrayBuffer())).digest('hex');
-    assert.ok(filename.endsWith(`-${hash.slice(0, 16)}.png`), filename);
+    assert.ok(filename.endsWith(`-${hash.slice(0, 16)}.${extension}`), filename);
   }
 }
 assert.equal(get('/assets/hackebein.png').status, 200);
