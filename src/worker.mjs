@@ -31,6 +31,10 @@ export default {
     if (requested.includes('*') || requested.includes(file.etag.slice(2))) {
       return new Response(null, { status: 304, headers });
     }
-    return new Response(request.method === 'HEAD' ? null : file.body, { headers });
+    if (request.method === 'HEAD') return new Response(null, { headers });
+    const body = file.type === 'image/png'
+      ? Uint8Array.from(atob(file.body), character => character.charCodeAt(0))
+      : file.body;
+    return new Response(body, { headers });
   },
 };
