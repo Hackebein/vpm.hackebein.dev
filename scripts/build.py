@@ -80,7 +80,7 @@ def main():
             'body': base64.b64encode(body).decode('ascii') if image else body.decode('utf-8'),
         }
     for expected in ('/index.html', '/index.json', '/assets/listing.js', '/assets/listing.css', '/assets/favicon.svg',
-                     '/assets/hackebein.png', '/assets/previews.json'):
+                     '/assets/hackebein.png', '/assets/previews.json', '/assets/package-links.json'):
         if expected not in files:
             raise ValueError(f'Missing static file {expected}')
     validate_previews(files)

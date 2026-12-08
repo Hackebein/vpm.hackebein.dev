@@ -30,6 +30,17 @@ const versions = Object.values(listing.packages).flatMap(entry => Object.values(
 assert.ok(versions.every(entry => !/(^|\.)vpmm\.dev$/i.test(new URL(entry.url).hostname)));
 assert.ok(versions.every(entry => entry.zipSHA256 === entry.sha256));
 
+const packageLinks = await get('/assets/package-links.json').json();
+for (const [id, links] of Object.entries(packageLinks)) {
+  assert.ok(Object.hasOwn(listing.packages, id), id);
+  for (const [field, address] of Object.entries(links)) {
+    assert.ok(field === 'documentationUrl' || field === 'changelogUrl', `${id}: ${field}`);
+    const url = new URL(address);
+    assert.equal(url.protocol, 'https:', address);
+    assert.ok(!url.username && !url.password, id);
+  }
+}
+
 const previews = await get('/assets/previews.json').json();
 assert.ok(previews['hackebein.objecttracking'].images.length);
 assert.ok(previews['nadena.dev.ndmf'].images.length);
