@@ -1,0 +1,25 @@
+{
+  "com.poiyomi.thryeditor": {
+    "documentationUrl": "https://www.poiyomi.com/thryeditor",
+    "changelogUrl": "https://github.com/poiyomi/ThryEditor/blob/master/CHANGELOG.md"
+  },
+  "com.ygdr.mdv": {
+    "documentationUrl": "https://github.com/YerGodDamnRight/YGDR-MDViewer#usage"
+  },
+  "hackebein.dependency-finder": {
+    "documentationUrl": "https://github.com/Hackebein/hackebein.dependency-finder#readme",
+    "changelogUrl": "https://github.com/Hackebein/hackebein.dependency-finder/releases/tag/dependency-finder-v1.0.0"
+  },
+  "hackebein.objecttracking": {
+    "documentationUrl": "https://object-tracking.hackebein.dev/docs/",
+    "changelogUrl": "https://object-tracking.hackebein.dev/changelog/"
+  },
+  "hackebein.vpm.packager": {
+    "documentationUrl": "https://github.com/Hackebein/hackebein.vpm.packager#readme",
+    "changelogUrl": "https://github.com/Hackebein/hackebein.vpm.packager/compare/v0.1.3...v0.1.4"
+  },
+  "nadena.dev.ndmf": {
+    "documentationUrl": "https://ndmf.nadena.dev/",
+    "changelogUrl": "https://github.com/bdunderscore/ndmf/blob/main/CHANGELOG.md"
+  }
+}

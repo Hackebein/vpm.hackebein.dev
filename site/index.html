@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hackebein's VRChat packages for VCC and ALCOM.">
+  <meta property="og:title" content="Hackebein's VPM Listing">
+  <meta property="og:description" content="VRChat packages for VCC and ALCOM.">
+  <link rel="canonical" href="https://vpm.hackebein.dev/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/listing.css?v=4">
+  <script src="/assets/listing.js?v=3" defer></script>
+  <title>Hackebein's VPM Listing</title>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <img src="/assets/hackebein.png" alt="" width="96" height="96">
+        <div>
+          <h1>Hackebein’s VPM Listing</h1>
+          <p>Install these VRChat packages with Creator Companion or ALCOM.</p>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="vcc://vpm/addRepo?url=https%3A%2F%2Fvpm.hackebein.dev%2Findex.json">Open in VCC or ALCOM</a>
+        <button type="button" id="copy">Copy listing URL</button>
+        <a href="/index.json">View JSON</a>
+      </div>
+    </header>
+    <p id="status" role="status">Loading packages…</p>
+    <section aria-labelledby="own-title" class="package-group" hidden>
+      <h2 id="own-title">Hackebein’s packages</h2>
+      <div id="own-packages"></div>
+    </section>
+    <section aria-labelledby="dependencies-title" class="package-group" hidden>
+      <h2 id="dependencies-title">Dependencies</h2>
+      <div id="dependencies"></div>
+    </section>
+    <noscript><p>The package list requires JavaScript. <a href="/index.json">Read the listing JSON</a>.</p></noscript>
+  </main>
+</body>
+</html>
